@@ -21,3 +21,14 @@ Release 2.0
 Balance Sheet Template
 
 <img width="1437" alt="Release 2 with Balance Sheet" src="https://github.com/basangouda46/Personal-Finance-Dashboard/assets/54644263/7cf79bcd-2957-4abe-a0ea-46fdcc2e9ad4">
+
+Release 4.0
+
+<img width="1434" height="819" alt="Release 4 0 - 1" src="https://github.com/user-attachments/assets/b11165e3-06da-4dba-b70e-31179977831b" />
+
+<img width="1433" height="815" alt="Release 4 0 -2" src="https://github.com/user-attachments/assets/c2948ad6-7339-489d-a7b4-526601309ca2" />
+
+
+
+
+
